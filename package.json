@@ -29,12 +29,12 @@
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.2.6",
     "@fontsource/ibm-plex-mono": "^5.2.6",
-    "dompurify": "^3.2.7",
-    "marked": "^18.0.13",
+    "dompurify": "^3.4.16",
+    "marked": "^18.0.14",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-router-dom": "^7.18.4",
-    "sql-formatter": "^15.6.10"
+    "sql-formatter": "^15.9.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
