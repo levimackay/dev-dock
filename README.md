@@ -92,7 +92,7 @@ pnpm e2e:ui           # the same, in Playwright's UI mode
 
 pnpm lint             # ESLint
 pnpm format           # Prettier, writing
-pnpm verify           # everything CI runs, in one command
+pnpm verify           # format check, lint, build, test, and bundle size, as CI runs them
 ```
 
 First run of the end-to-end suite needs the browser binary:
@@ -177,8 +177,8 @@ they are covered end-to-end instead, where the coverage tool cannot see them.
 
 ## Contributing
 
-Pull requests are welcome. `pnpm verify` must pass, which is the same set of
-checks CI runs. New tools follow `docs/TOOL-AUTHORING.md`; new dependencies need
+Pull requests are welcome. `pnpm verify` must pass; CI runs those checks plus
+the end-to-end suite. New tools follow `docs/TOOL-AUTHORING.md`; new dependencies need
 a line in `PROGRESS.md` explaining what they replace and why writing it by hand
 was worse.
 
