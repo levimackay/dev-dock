@@ -177,8 +177,8 @@ they are covered end-to-end instead, where the coverage tool cannot see them.
 
 ## Contributing
 
-Pull requests are welcome. `pnpm verify` must pass, which is the same set of
-checks CI runs. New tools follow `docs/TOOL-AUTHORING.md`; new dependencies need
+Pull requests are welcome. `pnpm verify` must pass; CI runs those checks plus
+the end-to-end suite. New tools follow `docs/TOOL-AUTHORING.md`; new dependencies need
 a line in `PROGRESS.md` explaining what they replace and why writing it by hand
 was worse.
 
